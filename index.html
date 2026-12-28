@@ -1,29 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Emperor · Video editing for Mac</title>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emperor · Video per i social, sul tuo Mac</title>
+<meta name="description" content="Taglia, sottotitola ed esporta i tuoi video per i social, sul tuo Mac. Prova gratuita di 7 giorni.">
+<link rel="icon" href="logo.svg"><meta property="og:title" content="Emperor"><meta property="og:description" content="Video per i social, sul tuo Mac.">
 <style>
-body{margin:0;background:#0f1011;color:#eee;font:17px/1.55 -apple-system,sans-serif}
-main{max-width:900px;margin:auto;padding:32px 20px}
-h1{letter-spacing:.2em;font-size:40px;margin:0}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:#1d1f21;border:1px solid #333;border-top-color:#b5151b;border-radius:10px;padding:18px;text-align:center}
-.price{font-size:34px;font-weight:700;margin:0}
-.btn{display:inline-block;background:#b5151b;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none}
-.muted,footer{color:#a5a9ae} a{color:#eee}
-</style></head><body><main>
-<h1>EMPEROR</h1>
-<p>A desktop video editing app for macOS.<br><span class="muted" lang="it">Un’app di montaggio video per Mac.</span></p>
-<h2>What it does · Cosa fa</h2>
-<ul>
-<li>Trim and join your own clips · Taglia e unisce le tue clip</li>
-<li>Generate and translate subtitles with AI · Crea e traduce i sottotitoli con l’AI</li>
-<li>Add text and watermarks · Aggiunge testo e filigrana</li>
-<li>Export in social media formats · Esporta nei formati per i social</li>
-</ul>
-<p>7-day free trial. Download coming soon.<br><span class="muted" lang="it">Prova gratuita di 7 giorni. Download in arrivo.</span></p>
-<h2>License · Licenza</h2>
-<div class="cards"><div class="card"><h3>1 Mac</h3><p class="price">€59</p><p>One-time payment · Pagamento unico</p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw">Buy · Acquista</a></div><div class="card"><h3>3 Mac</h3><p class="price">€99</p><p>One-time payment · Pagamento unico</p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw">Buy · Acquista</a></div><div class="card"><h3>5 Mac</h3><p class="price">€139</p><p>One-time payment · Pagamento unico</p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw">Buy · Acquista</a></div></div>
-<p class="muted">Payments and invoices are handled by Polar, merchant of record.</p>
-<footer><p>Support · Assistenza: <a href="mailto:martinadeluca.content@gmail.com">martinadeluca.content@gmail.com</a></p></footer>
-</main></body></html>
-<p style="text-align:center"><a href="legale.html">Termini, rimborsi e privacy · Terms and privacy</a></p>
+:root{--bg:#0b0c0e;--panel:#15171a;--line:#2a2d32;--red:#d11a22;--fg:#f2f3f5;--mut:#a7adb5;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html:lang(it) [lang=en],html:lang(en) [lang=it]{display:none}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav{display:flex;align-items:center;gap:18px;padding:18px 0;flex-wrap:wrap}
+nav img{width:40px;height:40px}.brand{font-weight:800;letter-spacing:.25em;margin-right:auto}
+nav a{color:var(--mut);text-decoration:none;font-size:.95rem}
+button.lang{background:none;border:1px solid var(--line);color:var(--fg);border-radius:20px;padding:5px 14px;cursor:pointer}
+header{text-align:center;padding:56px 0 20px;background:radial-gradient(60% 55% at 50% 30%,#d11a2244,transparent)}
+header img.logo{width:104px;filter:drop-shadow(0 12px 30px #d11a2277)}
+h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.08;margin:18px auto;max-width:16ch;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#ff4a50}h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;margin:80px 0 26px}
+.lead,.muted,.card p,footer{color:var(--mut)}.lead{font-size:1.2rem;max-width:40ch;margin:0 auto 26px}
+.btn{display:inline-block;background:linear-gradient(#ee2a32,#9d0f16);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;margin:5px;box-shadow:0 8px 24px #d11a2240;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:none;border:1px solid var(--line);box-shadow:none}
+.shot{display:block;width:100%;height:auto;margin:40px 0 0;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px #000c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.card h3{margin:6px 0}.ico{font-size:2rem}
+.price{text-align:center}.price.best{border-color:var(--red);box-shadow:0 0 40px #d11a2233}.amount{font-size:2.8rem;font-weight:800;color:var(--fg)!important;margin:0}
+.creator{margin-top:80px;text-align:center;padding:36px 24px;border-radius:20px;border:1px solid var(--red);background:linear-gradient(135deg,#2a0d10,#15171a)}
+.creator h2{margin-top:0}
+footer{text-align:center;border-top:1px solid var(--line);margin-top:80px;padding:28px 0;font-size:.95rem}a{color:#ff8a8e}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="wrap">
+<nav><img src="logo.svg" alt=""><span class="brand">EMPEROR</span><a href="#funzioni"><span lang="it">Funzioni</span><span lang="en">Features</span></a><a href="#prezzi"><span lang="it">Prezzi</span><span lang="en">Pricing</span></a><a href="#creator">Creator</a><button class="lang" type="button">IT / EN</button></nav>
+<header><img class="logo" src="logo.svg" alt="Logo Emperor">
+<h1><span lang="it">Dalle clip al post, <em>senza impazzire.</em></span><span lang="en">From clips to post, <em>without the headache.</em></span></h1>
+<p class="lead"><span lang="it">Taglia, sottotitola ed esporta i tuoi video per i social, direttamente sul tuo Mac.</span><span lang="en">Trim, subtitle and export your social videos, right on your Mac.</span></p>
+<a class="btn" href="#scarica"><span lang="it">Prova gratis 7 giorni</span><span lang="en">Try free for 7 days</span></a><a class="btn ghost" href="#funzioni"><span lang="it">Scopri cosa fa</span><span lang="en">See what it does</span></a>
+<img class="shot" src="app.jpg" width="1920" height="1250" alt="Schermata di Emperor con una clip caricata"></header>
+<h2 id="funzioni"><span lang="it">Tutto in una schermata</span><span lang="en">Everything on one screen</span></h2><div class="grid"><article class="card"><div class="ico" aria-hidden="true">✂️</div><h3><span lang="it">Taglia e unisci</span><span lang="en">Trim and join</span></h3><p><span lang="it">Scegli i momenti buoni e montali in un solo video.</span><span lang="en">Pick the good moments and join them into one video.</span></p></article><article class="card"><div class="ico" aria-hidden="true">💬</div><h3><span lang="it">Sottotitoli con l’AI</span><span lang="en">AI subtitles</span></h3><p><span lang="it">Li crea dalla voce e li traduce, con il font e il colore che vuoi.</span><span lang="en">Created from speech and translated, in your font and colour.</span></p></article><article class="card"><div class="ico" aria-hidden="true">📐</div><h3><span lang="it">Formati per i social</span><span lang="en">Social formats</span></h3><p><span lang="it">9:16, 16:9, 1:1, 4:5 e 2:3, anche più formati insieme.</span><span lang="en">9:16, 16:9, 1:1, 4:5 and 2:3, several at once.</span></p></article><article class="card"><div class="ico" aria-hidden="true">✨</div><h3><span lang="it">Testo e filigrana</span><span lang="en">Text and watermark</span></h3><p><span lang="it">Titoli sul video e la tua firma.</span><span lang="en">On-screen titles and your signature.</span></p></article><article class="card"><div class="ico" aria-hidden="true">📝</div><h3><span lang="it">Testi per pubblicare</span><span lang="en">Publishing copy</span></h3><p><span lang="it">L’AI propone titolo, descrizione e hashtag.</span><span lang="en">AI drafts title, description and hashtags.</span></p></article><article class="card"><div class="ico" aria-hidden="true">🔒</div><h3><span lang="it">Sul tuo Mac</span><span lang="en">On your Mac</span></h3><p><span lang="it">Video e audio vengono elaborati sul computer, non caricati online.</span><span lang="en">Video and audio are processed on your computer, not uploaded.</span></p></article></div>
+<h2 id="scarica"><span lang="it">Scarica Emperor 1.5.3</span><span lang="en">Download Emperor 1.5.3</span></h2>
+<div style="text-align:center"><a class="btn" href="https://github.com/iltexano32/emperor-site/releases/download/v1.5.3/Emperor-1.5.3-AppleSilicon.dmg">Mac Apple Silicon (M1+)</a><a class="btn" href="https://github.com/iltexano32/emperor-site/releases/download/v1.5.3/Emperor-1.5.3-Intel.dmg">Mac Intel</a>
+<p class="muted"><span lang="it">Prova gratuita di 7 giorni. Al primo uso scarica i modelli AI (serve internet).</span><span lang="en">7-day free trial. AI models are downloaded on first use (internet required).</span></p>
+<p class="muted"><span lang="it">Emperor non è notarizzata da Apple. Al primo avvio macOS la blocca: apri Impostazioni di Sistema → Privacy e sicurezza → Apri comunque.</span><span lang="en">Emperor is not notarized by Apple. On first launch macOS blocks it: open System Settings → Privacy &amp; Security → Open Anyway.</span></p></div>
+<h2 id="prezzi"><span lang="it">Una licenza, per sempre tua</span><span lang="en">One payment, yours to keep</span></h2><div class="grid"><article class="card price"><h3>1 Mac</h3><p class="amount">€59</p><p><span lang="it">Pagamento unico</span><span lang="en">One-time payment</span></p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw"><span lang="it">Acquista</span><span lang="en">Buy</span></a></article><article class="card price best"><h3>3 Mac</h3><p class="amount">€99</p><p><span lang="it">Pagamento unico</span><span lang="en">One-time payment</span></p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw"><span lang="it">Acquista</span><span lang="en">Buy</span></a></article><article class="card price"><h3>5 Mac</h3><p class="amount">€139</p><p><span lang="it">Pagamento unico</span><span lang="en">One-time payment</span></p><a class="btn" href="https://buy.polar.sh/polar_cl_oM1MTf6b8rHrXcYXU6jJzDZ5hdsdGcyBliFH63rkaUw"><span lang="it">Acquista</span><span lang="en">Buy</span></a></article></div>
+<p class="muted" style="text-align:center"><span lang="it">Pagamenti e fatture sono gestiti da Polar, merchant of record. Rimborso entro 14 giorni.</span><span lang="en">Payments and invoices are handled by Polar, merchant of record. 14-day refunds.</span></p>
+<section class="creator" id="creator"><h2><span lang="it">Stai iniziando a fare video?</span><span lang="en">Just starting out as a creator?</span></h2>
+<p class="lead"><span lang="it">Candidati come creator: provi Emperor per 7 giorni e ci dici cosa funziona e cosa no. Nessun obbligo di pubblicare. Solo maggiorenni.</span><span lang="en">Apply as a creator: try Emperor for 7 days and tell us what works and what doesn’t. No obligation to post. Adults only.</span></p>
+<a class="btn" href="mailto:martinadeluca.content@gmail.com?subject=Creator%20Emperor&body=Ciao%21%20Voglio%20provare%20Emperor%20per%207%20giorni.%0A%0ANome%3A%0AProfilo%20%28link%29%3A%0AChe%20video%20faccio%3A%0AIl%20mio%20Mac%20%28Apple%20Silicon%20o%20Intel%29%3A%0A%0AHo%20almeno%2018%20anni%20e%20acconsento%20a%20essere%20ricontattato%20via%20email%20sulla%20prova."><span lang="it">Candidati via email</span><span lang="en">Apply by email</span></a>
+<p class="muted"><span lang="it">Usiamo i tuoi dati solo per questa prova.</span><span lang="en">We use your data only for this trial.</span> <a href="legale.html">Privacy</a></p></section>
+<footer><p><span lang="it">Assistenza</span><span lang="en">Support</span>: <a href="mailto:martinadeluca.content@gmail.com">martinadeluca.content@gmail.com</a></p><p><a href="legale.html"><span lang="it">Termini, rimborsi e privacy</span><span lang="en">Terms, refunds and privacy</span></a></p></footer>
+</div><script>
+const h=document.documentElement;
+if(!navigator.language.startsWith('it'))h.lang='en';
+document.querySelector('.lang').onclick=()=>{h.lang=h.lang==='it'?'en':'it'};
+</script></body></html>
