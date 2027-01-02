@@ -390,6 +390,8 @@
         .shots{columns:2 380px;column-gap:24px;max-width:1100px;margin:0 auto}
         .shot{break-inside:avoid;margin:0 0 24px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:16px;overflow:hidden}
         .shot img{display:block;width:100%;height:auto}.shot figcaption{padding:16px 20px;color:#a0a0a0;font-size:14px}.shot b{display:block;color:#fff;font-size:16px}
+        .demo{max-width:1100px;margin:0 auto 24px}
+        .demo video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
     </style>
 </head>
 <body id="top">
@@ -414,6 +416,7 @@
             <p class="subtitle">Taglia, sottotitola ed esporta video per i social sul tuo Mac o PC Windows. 14 giorni di prova, poi paghi una volta: da €59.</p>
             <div class="hero-buttons">
                 <a href="#download" class="btn-primary">Scarica su Mac o Windows</a>
+                <a href="#demo" class="btn-ghost">Guarda il video</a>
                 <a href="#features" class="btn-ghost">Scopri cosa fa</a>
             </div>
         </div>
@@ -588,11 +591,20 @@
 
             <div style="margin-top: 80px;">
                 <h2 style="text-align: center; font-size: 36px; margin-bottom: 48px;">Emperor in azione</h2>
+                <figure class="shot demo" id="demo" style="scroll-margin-top:100px">
+                    <video controls muted playsinline preload="metadata" poster="shot-taglio.jpg" aria-label="Video dimostrativo di Emperor">
+                        <source src="emperor-demo.mp4" type="video/mp4">
+                        <a href="emperor-demo.mp4">Guarda il video</a>
+                    </video>
+                    <figcaption><b>Guarda come funziona</b>Dalla clip ai file pronti in un minuto di video, senza audio.</figcaption>
+                </figure>
                 <div class="shots">
+                    <figure class="shot"><img src="shot-dashboard.jpg" alt="La tua dashboard" loading="lazy"><figcaption><b>La tua dashboard</b>Crea un progetto e riprendi quelli salvati.</figcaption></figure>
                     <figure class="shot"><img src="shot-taglio.jpg" alt="Tagli con i tasti 1–8" loading="lazy"><figcaption><b>Tagli con i tasti 1–8</b>Anteprima, forma d’onda e Hot Cue.</figcaption></figure>
                     <figure class="shot"><img src="shot-export.jpg" alt="Esportazione" loading="lazy"><figcaption><b>Esportazione</b>La barra mostra a che punto è il video.</figcaption></figure>
                     <figure class="shot"><img src="shot-social.jpg" alt="Pubblicazione" loading="lazy"><figcaption><b>Pubblicazione</b>Un tasto per ogni piattaforma, con i testi proposti dall’AI.</figcaption></figure>
                     <figure class="shot"><img src="shot-sottotitoli.jpg" alt="Correggi i sottotitoli" loading="lazy"><figcaption><b>Correggi i sottotitoli</b>Testo e tempi modificabili riga per riga.</figcaption></figure>
+                    <figure class="shot"><img src="shot-riepilogo.jpg" alt="Controlla prima di creare" loading="lazy"><figcaption><b>Controlla prima di creare</b>Formati, risoluzione e sottotitoli in un riepilogo.</figcaption></figure>
                 </div>
             </div>
         </div>
