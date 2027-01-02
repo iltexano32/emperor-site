@@ -1,6 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
-<defs><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset=".48" stop-color="#8b929a"/><stop offset=".52" stop-color="#5d646c"/><stop offset="1" stop-color="#c9ced3"/></linearGradient>
-<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a50"/><stop offset="1" stop-color="#8e0b12"/></linearGradient></defs>
-<path d="M48 3 87 25v46L48 93 9 71V25z" fill="url(#m)"/><path d="M48 10 81 29v38L48 86 15 67V29z" fill="#121417"/>
-<path d="M27 60 23 33l15 12 10-21 10 21 15-12-4 27z" fill="url(#r)"/><rect x="27" y="64" width="42" height="7" rx="2" fill="url(#r)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1e2f" />
+      <stop offset="100%" stop-color="#0b0b12" />
+    </radialGradient>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe259" />
+      <stop offset="100%" stop-color="#ffa751" />
+    </linearGradient>
+    <linearGradient id="neon-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="100%" stop-color="#7000ff" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sfondo rotondo High-Tech -->
+  <circle cx="50" cy="50" r="48" fill="url(#bg-grad)" stroke="url(#neon-cyan)" stroke-width="1.5" />
+  
+  <!-- Onde audio/video di montaggio sullo sfondo (stilizzate) -->
+  <path d="M25 65 L35 55 L45 70 L55 45 L65 60 L75 50 L80 55" fill="none" stroke="url(#neon-cyan)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+
+  <!-- Corona Imperiale di Emperor (Simbolo Principale Minimalista) -->
+  <path d="M30 60 L25 40 L38 48 L50 32 L62 48 L75 40 L70 60 Z" fill="url(#gold-grad)" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.6))" />
+  
+  <!-- Dettagli preziosi alla base della corona -->
+  <rect x="32" y="57" width="36" height="3" rx="1.5" fill="#ffffff" opacity="0.9" />
+  <circle cx="50" cy="30" r="2" fill="#ffffff" />
+  <circle cx="24" cy="38" r="1.5" fill="#ffffff" />
+  <circle cx="76" cy="38" r="1.5" fill="#ffffff" />
 </svg>
